@@ -41,7 +41,7 @@
           </div>
           <h1>Hola, soy <span>Alejandro Núñez</span></h1>
           <p class="hero-intro"><strong>Ingeniero Informático</strong> con más de 4 años de experiencia en desarrollo de software, modernización de sistemas y operación de infraestructura cloud.</p>
-          <p class="hero-summary">Me especializo en construir APIs, procesar datos y modernizar plataformas con <strong>Python, FastAPI, React y Google Cloud.</strong></p>
+          <p class="hero-summary">Me especializo en construir APIs, procesar datos y modernizar plataformas con <strong>Python, Litestar, JavaScript y Google Cloud.</strong></p>
           <div class="hero-actions">
             <div class="hero-socials" aria-label="Redes y contacto">
               <a class="social-button social-email" href="mailto:anunezr1302@gmail.com" aria-label="Enviar un correo a Alejandro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/><path d="m3 8 9 6 9-6"/></svg><span>Contáctame</span></a>
@@ -63,25 +63,32 @@
               <p class="period">jul 2022 — ago 2026</p>
             </div>
             <div class="experience-content">
-              <p>Encargado del desarrollo y liderazgo técnico de una plataforma de estudios de remuneraciones y compensaciones, participando en la evolución de aplicaciones, integraciones, infraestructura y continuidad operacional.</p>
+              <p>Durante esta etapa trabajé en distintas capas de una plataforma de remuneraciones y compensaciones utilizada por varios estudios, cada uno con sus propias rutas, configuraciones e interfaces. Mi recorrido fue desde mantener y ampliar el sistema principal en PHP y Symfony hasta contribuir a su modernización gradual con Python y JavaScript.</p>
               <ul class="experience-highlights">
                 <li>
-                  Migración de sistemas a Google Compute Engine, Cloud Run y Cloud SQL.
+                  Desarrollé y mantuve funcionalidades del sistema principal en PHP y Symfony 3.4, y participé en su modernización progresiva hacia Python y JavaScript.
                 </li>
                 <li>
-                  Modernización de Symfony 3.4 hacia Python y React.
+                  Construí APIs REST y procesos para cargar, validar, normalizar y homologar datos; además generé reportes y archivos Excel/CSV para los estudios.
                 </li>
                 <li>
-                  Diseño y mantenimiento de APIs REST con FastAPI, Litestar, Pydantic, SQLAlchemy y AsyncIO.
+                  Desarrollé servicios independientes con Litestar y frontend en JavaScript vanilla y jQuery, desplegados en Cloud Run; además, migré el entorno a Compute Engine y trabajé con Cloud SQL y DNS.
                 </li>
                 <li>
-                  Coordinación de hasta 3 desarrolladores, revisiones de código y mentoría.
+                  Integré el envío de correos con Microsoft Graph y Entra ID, y contribuí a la continuidad operacional con Docker, Linux, Apache y systemd.
+                </li>
+                <li>
+                  Coordiné un equipo de hasta tres desarrolladores y promoví revisiones de código, mentoría y priorización del trabajo con Jira Kanban.
                 </li>
               </ul>
               <div class="tag-list">
+                <span>PHP</span>
+                <span>Symfony</span>
                 <span>Python</span>
-                <span>FastAPI</span>
-                <span>React</span>
+                <span>Litestar</span>
+                <span>JavaScript vanilla</span>
+                <span>jQuery</span>
+                <span>MySQL</span>
                 <span>Google Cloud</span>
               </div>
             </div>
@@ -121,13 +128,37 @@
       <section class="section section-muted" id="proyectos">
         <div class="page-width">
           <div class="section-heading">
-            <h2>Proyectos</h2>
+            <h2><span class="projects-heading-icon" aria-hidden="true">{···}</span> Proyectos</h2>
           </div>
-          <div class="projects-empty">
-            <p class="project-number">Próximamente</p>
-            <h3>Mis proyectos de GitHub</h3>
-            <p>Actualmente en desarrollo</p>
-            <a class="text-link" href="https://github.com/anunez-dev" target="_blank" rel="noreferrer">Ver mi GitHub →</a>
+          <div class="project-grid">
+            <article class="project-card">
+              <a class="project-preview" href="./index.html" target="_blank" rel="noreferrer" aria-label="Vista previa del portfolio">
+                <div class="preview-browser-bar" aria-hidden="true"><span></span><span></span><span></span><i></i><b></b></div>
+                <div class="preview-page" aria-hidden="true">
+                  <div class="preview-nav"><strong>AN.</strong><span>Experiencia　 Proyectos　 Sobre mí</span></div>
+                  <div class="preview-hero">
+                    <img src="./assets/alejandro-nunez.jpeg" alt="">
+                    <small>INGENIERO INFORMÁTICO</small>
+                    <strong>Hola, soy<br><em>Alejandro Núñez</em></strong>
+                    <span>Desarrollo backend · Modernización de sistemas</span>
+                    <div><i></i><i></i><i></i></div>
+                  </div>
+                </div>
+              </a>
+              <div class="project-details">
+                <h3>Portfolio profesional</h3>
+                <div class="project-tech" aria-label="Tecnologías">
+                  <span class="tech-chip"><b aria-hidden="true">5</b> HTML5</span>
+                  <span class="tech-chip"><b aria-hidden="true">✳</b> CSS3</span>
+                  <span class="tech-chip"><b aria-hidden="true">JS</b> JavaScript</span>
+                </div>
+                <p>Sitio personal para contar mi recorrido como desarrollador, mostrar mi experiencia y compartir las tecnologías y proyectos en los que he trabajado.</p>
+                <div class="project-actions">
+                  <a class="project-button" href="https://github.com/anunez-dev/portfolio" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.99c.85 0 1.7.11 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.59c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg> Código</a>
+                  <a class="project-button" href="./index.html" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg> Vista previa</a>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -137,7 +168,7 @@
         </div>
         <div class="about-grid">
           <div>
-            <p>Soy Ingeniero Informático especializado en desarrollo backend y fullstack. He trabajado en APIs, procesamiento de datos, generación de reportes y modernización de plataformas utilizadas en distintos estudios.</p>
+            <p>Soy Ingeniero Informático especializado en desarrollo backend y fullstack. He trabajado en APIs, procesamiento de datos, generación de reportes y modernización de plataformas utilizadas en distintos proyectos.</p>
             <p>Me interesa comprender el problema completo: desde la arquitectura y la operación cloud hasta la experiencia de las personas que utilizan el producto. También utilizo asistentes de IA como apoyo al desarrollo, revisando y validando siempre sus propuestas.</p>
             <p class="education"><strong>Ingeniería Informática con mención en Gestión de la Información</strong><br> Universidad de Playa Ancha · 2017–2022</p>
           </div>
@@ -146,11 +177,11 @@
             <div class="skill-groups">
               <div>
                 <strong>Backend</strong>
-                <p>Python · FastAPI · Litestar · Pydantic · SQLAlchemy · AsyncIO · Symfony</p>
+                <p>PHP · Symfony · Twig · Python · Litestar · Pydantic · SQLAlchemy · Jinja2</p>
               </div>
               <div>
                 <strong>Frontend</strong>
-                <p>React · Angular · TypeScript · JavaScript · HTML5 · CSS3</p>
+                <p>JavaScript vanilla · jQuery · Angular · TypeScript · HTML5 · CSS3</p>
               </div>
               <div>
                 <strong>Cloud e infraestructura</strong>
@@ -158,7 +189,7 @@
               </div>
               <div>
                 <strong>Herramientas</strong>
-                <p>Git · Jira · Kanban · Pytest · Microsoft Graph · Entra ID · Firebase</p>
+                <p>Git · Jira · Kanban · Microsoft Graph · Entra ID · Firebase</p>
               </div>
             </div>
           </aside>

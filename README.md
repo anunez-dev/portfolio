@@ -1,40 +1,78 @@
 # Portfolio de Alejandro Núñez
 
-Sitio personal para presentar mi trayectoria como ingeniero informático, mi experiencia en desarrollo backend y fullstack, las tecnologías con las que trabajo y mis medios de contacto.
+Portfolio personal creado para presentar mi recorrido como Ingeniero Informático y desarrollador backend y fullstack. Reúne mi experiencia, las tecnologías con las que he trabajado y una forma directa de contactarme.
+
+**[Ver el repositorio en GitHub](https://github.com/anunez-dev/portfolio)**
+
+## Contenido
+
+- [Acerca del sitio](#acerca-del-sitio)
+- [Tecnologías](#tecnologías)
+- [Ejecución local](#ejecución-local)
+- [Estructura del proyecto](#estructura-del-proyecto)
+- [Personalización](#personalización)
+- [Contacto](#contacto)
+
+## Acerca del sitio
+
+El sitio está escrito en español y organizado como una presentación profesional:
+
+- **Presentación:** perfil y enlaces de contacto.
+- **Experiencia:** responsabilidades y aportes en desarrollo, modernización y operación de sistemas.
+- **Proyectos:** proyectos personales con enlaces a su código y vista previa.
+- **Sobre mí:** perfil, formación y tecnologías.
+- **Contacto:** correo, LinkedIn y GitHub.
+
+La interfaz se adapta a pantallas pequeñas e incluye navegación móvil, resaltado de la sección activa y actualización automática del año en el pie de página. Se construyó sin frameworks ni dependencias externas.
 
 ## Tecnologías
 
-- HTML5
-- CSS3
-- JavaScript
+- HTML5 semántico
+- CSS3, Grid y Flexbox
+- JavaScript vanilla
 
-El sitio es estático y no requiere dependencias ni proceso de compilación.
+## Ejecución local
 
-## Verlo en local
+No hace falta instalar paquetes ni compilar el proyecto.
 
-Clona el repositorio y abre `index.html` en un navegador. También puedes usar una extensión como Live Server en Visual Studio Code.
+1. Clona el repositorio:
 
-## Secciones
+   ```bash
+   git clone https://github.com/anunez-dev/portfolio.git
+   cd portfolio
+   ```
 
-- Presentación y contacto
-- Experiencia laboral
-- Proyectos
-- Perfil profesional y tecnologías
+2. Abre `index.html` en el navegador, o inicia un servidor local. Por ejemplo, con Python:
 
-## Estructura
+   ```bash
+   python -m http.server 8000
+   ```
+
+3. Visita `http://localhost:8000`.
+
+También puedes abrir la carpeta en Visual Studio Code y usar una extensión como Live Server.
+
+## Estructura del proyecto
 
 ```text
-.
+portfolio/
 ├── assets/
-│   └── alejandro-nunez.jpeg
-├── index.html
-├── main.js
-├── styles.css
+│   └── alejandro-nunez.jpeg  # Foto del perfil
+├── index.html                # Contenido y estructura
+├── main.js                   # Navegación y comportamiento
+├── styles.css                # Diseño adaptable
 └── README.md
 ```
 
+## Personalización
+
+- Actualiza textos, enlaces y secciones en `index.html`.
+- Cambia colores, tipografía y distribución en `styles.css`.
+- Ajusta el menú y el comportamiento de navegación en `main.js`.
+- Sustituye `assets/alejandro-nunez.jpeg` para cambiar la foto de perfil.
+
 ## Contacto
 
-- Correo: [anunezr1302@gmail.com](mailto:anunezr1302@gmail.com)
-- [LinkedIn](https://linkedin.com/in/alejandro-nunez-dev)
-- [GitHub](https://github.com/anunez-dev)
+- **Correo:** [anunezr1302@gmail.com](mailto:anunezr1302@gmail.com)
+- **LinkedIn:** [linkedin.com/in/alejandro-nunez-dev](https://linkedin.com/in/alejandro-nunez-dev)
+- **GitHub:** [github.com/anunez-dev](https://github.com/anunez-dev)
