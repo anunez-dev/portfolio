@@ -247,10 +247,13 @@ a {
   letter-spacing: -.055em;
 }
 .projects-heading-icon {
-  color: var(--text);
-  font-family: monospace;
-  font-size: .72em;
-  letter-spacing: -.14em;
+  fill: none;
+  height: 25px;
+  stroke: #ff8a00;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  width: 25px;
 }
 #proyectos .section-heading::after {
   background: linear-gradient(90deg, var(--accent), transparent);
@@ -420,12 +423,15 @@ a {
   gap: 7px;
   padding: 4px 11px;
 }
-.tech-chip b {
-  color: #f5d547;
-  font-size: .9rem;
+.tech-icon {
+  flex: 0 0 18px;
+  height: 18px;
+  width: 18px;
 }
-.tech-chip:nth-child(2) b { color: #38bdf8; }
-.tech-chip:nth-child(3) b { color: #f1d34f; font-size: .68rem; }
+.html-icon { fill: #e34f26; }
+.css-icon { fill: #1572b6; }
+.js-icon { fill: #f7df1e; }
+.js-icon .js-glyph { fill: #161616; }
 .project-actions { gap: 12px; }
 .project-button {
   align-items: center;
@@ -454,6 +460,27 @@ a {
   width: 17px;
 }
 .project-button:first-child svg { fill: currentColor; stroke: none; }
+.social-button .linkedin-icon, .project-button .linkedin-icon, .social-links .linkedin-icon {
+  fill: #0a66c2;
+  stroke: none;
+}
+.social-button .github-icon, .project-button .github-icon, .social-links .github-icon {
+  fill: #f0f6fc;
+  stroke: none;
+}
+.social-button .email-icon {
+  fill: none;
+  stroke: #ff9b45;
+}
+.social-links a {
+  align-items: center;
+  display: inline-flex;
+  gap: 7px;
+}
+.social-links svg {
+  height: 17px;
+  width: 17px;
+}
 @media (max-width: 700px) {
   .project-card {
     gap: 22px;
@@ -499,17 +526,27 @@ a {
   margin: 4px 0 0;
 }
 .contact-card {
-  background: var(--accent);
-  color: var(--bg);
+  background: radial-gradient(ellipse at 100% 0, rgb(255 138 0 / 10%), transparent 48%), #151a26;
+  border: 1px solid var(--line);
+  border-left: 3px solid #ff8a00;
+  color: var(--text);
   padding: 48px;
 }
-.contact-card .eyebrow, .contact-card p {
-  color: #4f4900;
+.contact-card .eyebrow {
+  color: #ff9b45;
+}
+.contact-card p {
+  color: var(--muted);
 }
 .email-link {
-  border-bottom: 1px solid var(--bg);
+  border-bottom: 1px solid #ff8a00;
+  color: var(--text);
   display: inline-block;
   padding-bottom: 8px;
+  transition: color .2s;
+}
+.email-link:hover {
+  color: #ff9b45;
 }
 .social-links {
   display: flex;
