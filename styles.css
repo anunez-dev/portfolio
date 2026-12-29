@@ -265,6 +265,7 @@ a {
 }
 .project-grid {
   display: grid;
+  gap: clamp(48px, 7vw, 72px);
   grid-template-columns: 1fr;
 }
 .project-card {
@@ -388,6 +389,27 @@ a {
   height: 9px;
   width: 28px;
 }
+.preview-image {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.preview-screenshot {
+  height: calc(100% - 26px);
+  object-position: top;
+}
+.preview-stack {
+  display: grid;
+  grid-template-rows: repeat(5, minmax(0, 1fr));
+}
+.preview-stack img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+  width: 100%;
+}
 .project-details {
   display: flex;
   flex-direction: column;
@@ -405,6 +427,16 @@ a {
   font-size: 1rem;
   line-height: 1.55;
   margin: 0;
+}
+.project-status {
+  border: 1px solid #ff8a00;
+  border-radius: 999px;
+  color: #ff9b45;
+  display: inline-block;
+  font-size: .75rem;
+  letter-spacing: 0;
+  padding: 2px 10px;
+  vertical-align: middle;
 }
 .project-tech, .project-actions {
   align-items: center;
@@ -432,6 +464,14 @@ a {
 .css-icon { fill: #1572b6; }
 .js-icon { fill: #f7df1e; }
 .js-icon .js-glyph { fill: #161616; }
+.python-icon { fill: #4b8bbe; }
+.python-icon .python-tail { fill: #ffd43b; }
+.ts-icon { fill: #3178c6; }
+.ts-icon .ts-glyph { fill: none; stroke: #fff; stroke-width: 1.9; }
+.lua-icon { fill: #5c6bff; }
+.lua-icon .lua-moon { fill: #fff; }
+.litestar-icon { fill: #edb641; }
+.sqlite-icon { fill: none; stroke: #6cb8e6; stroke-width: 2; }
 .project-actions { gap: 12px; }
 .project-button {
   align-items: center;

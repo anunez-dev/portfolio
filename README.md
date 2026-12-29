@@ -57,7 +57,8 @@ También puedes abrir la carpeta en Visual Studio Code y usar una extensión com
 ```text
 portfolio/
 ├── assets/
-│   └── alejandro-nunez.jpeg  # Foto del perfil
+│   ├── alejandro-nunez.jpeg  # Foto del perfil
+│   └── proyectos/            # Imágenes de los proyectos
 ├── index.html                # Contenido y estructura
 ├── main.js                   # Navegación y comportamiento
 ├── styles.css                # Diseño adaptable
