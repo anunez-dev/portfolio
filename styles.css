@@ -145,6 +145,7 @@ a {
   color: var(--text);
 }
 .section {
+  scroll-margin-top: 24px;
   padding-block: 80px;
 }
 .section-heading {
