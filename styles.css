@@ -499,7 +499,7 @@ a {
   stroke-width: 1.8;
   width: 17px;
 }
-.project-button:first-child svg { fill: currentColor; stroke: none; }
+.project-button:first-child svg, .project-button .launcher-icon { fill: currentColor; stroke: none; }
 .social-button .linkedin-icon, .project-button .linkedin-icon, .social-links .linkedin-icon {
   fill: #0a66c2;
   stroke: none;
