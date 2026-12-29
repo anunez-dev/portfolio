@@ -428,16 +428,6 @@ a {
   line-height: 1.55;
   margin: 0;
 }
-.project-status {
-  border: 1px solid #ff8a00;
-  border-radius: 999px;
-  color: #ff9b45;
-  display: inline-block;
-  font-size: .75rem;
-  letter-spacing: 0;
-  padding: 2px 10px;
-  vertical-align: middle;
-}
 .project-tech, .project-actions {
   align-items: center;
   display: flex;
