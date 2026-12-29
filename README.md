@@ -2,7 +2,7 @@
 
 Portfolio personal creado para presentar mi recorrido como Ingeniero Informático y desarrollador backend y fullstack. Reúne mi experiencia, las tecnologías con las que he trabajado y una forma directa de contactarme.
 
-**[Ver el sitio](https://portfolio-anunez-dev.vercel.app)**
+**[Ver el sitio](https://alejandro-nunez.vercel.app)**
 
 ## Contenido
 
