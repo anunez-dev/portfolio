@@ -213,6 +213,9 @@ a {
   color: var(--muted);
   max-width: 600px;
 }
+.experience-highlights strong {
+  color: var(--text);
+}
 .text-link {
   color: var(--accent);
   font-weight: 700;
